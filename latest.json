@@ -1,54 +1,54 @@
 {
-  "version": "26.12.1021",
-  "pub_date": "2026-12-10T12:51:46.670Z",
+  "version": "26.12.1101",
+  "pub_date": "2026-12-11T01:19:09.568Z",
   "notes": "",
   "platforms": {
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMHB4MGIvVUtodGdaR25mTC9jZmhWdHZlZTdMcWxTa0hyWldOa2huM3dWdVpEL1VxaTUxS1YxWUJtdFBvTm5UbjNVU3NmR1JUZEF2RzF6M1cvbTBzV1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2NjcxCWZpbGU6TG9ic3RlciBCb3RzXzI2LjEyLjEwMjFfYW1kNjQuZGViCXZlcnNpb246MjYuMTIuMTAyMQowQlF1OEtsdzhmdGtwc1pyRHF5SkRJWGFzUWJEYnJwT3lndFpnMEd6VlhtREZsTmdFZzB4bUFkUjl1dVp5ZjFkNW9rcWFRelRaMWJ0MkE0aXZoVnJEQT09Cg==",
-      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1021/lobster-bots_26.12.1021_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMG5hV0F5djl4WFd6OHg4aVcrdHQ1NzJDTU1SeGlpanBIdXZlSTY2emllNHI1Y015VFJGanNOaWk1ZGVhM0lTUk9vSUNiT0ZaRURmaU83Yk9XU2hDUFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUxNTUxCWZpbGU6TG9ic3RlciBCb3RzXzI2LjEyLjExMDFfYW1kNjQuZGViCXZlcnNpb246MjYuMTIuMTEwMQp3NW1lQzgweWNTa011bTUvU3lsZktWdHNRT1lZQ0kzWnNpd00wbGdoVnR4clJEcVpselJmM1BRRExBd204MjViOTlFS1RWOGhBUGtpbWRMa3o2U2hCUT09Cg==",
+      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1101/lobster-bots_26.12.1101_amd64.deb"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMHN4Y2xsdzFZa3VzOXMyK29iYml3Yks0WklYN2FjMS9XME4vZFZ4Yyt4QVJwTzZ4U0xOK1paMDB1OUVwZ3ZWVlJ0QzROcHRlUDFmb0hQRVF2b2pOQ0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2NjcxCWZpbGU6TG9ic3RlciBCb3RzLTI2LjEyLjEwMjEtMS54ODZfNjQucnBtCXZlcnNpb246MjYuMTIuMTAyMQpzdjZya0ZRTUw1cmViZHdVTmxsNEt4TlRjMCsrSmtsaTc0YWs3TFgrOFozeWhrMVRmTytxZUVjSzhGUCtJVHFHS0hHRkl5ajBjT1pXL3lCaC9KanRDUT09Cg==",
-      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1021/lobster-bots_26.12.1021_x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMGlJZkxLaDlCR21ocUtKdmxBNjZER2x3TTR4aERRNGI5Mm9oZ0hTQ3ZZNVQvTFBGbmVISU9RVDk5MlIzaFRDclBzZEFyMTQreDRvREZ5WmJzaTlneXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUxNTUxCWZpbGU6TG9ic3RlciBCb3RzLTI2LjEyLjExMDEtMS54ODZfNjQucnBtCXZlcnNpb246MjYuMTIuMTEwMQoxdHJGdU5La014dVNweVdNUlJSNDJpWWMzcmFtMVNKdzg1MzhoRjNXM0NFNEZNbGU5TXVpN2J5eFl5RTk2NUR4QkdsTXlnckRsZzV3MHY0ZDRFcnlDdz09Cg==",
+      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1101/lobster-bots_26.12.1101_x86_64.rpm"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMHZMSWVYSjc5dDN1MVZuQWMzYWRQUUFBTW94Z3U2dk9SVHlyS1BDSjNnOExqM2JLWjhVTmpNdE5EU1owMUFRZFNOQ0pUWFludW5JUkdXQk9JL2RVeVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2NjcxCWZpbGU6TG9ic3RlciBCb3RzXzI2LjEyLjEwMjFfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoyNi4xMi4xMDIxCmREamdMSlZFRFhCTGxtWDZCYUhqREt3RVQwSFZqYUFvbFdDWHE3T2Z1NXZQTHlCaUlWL3IvbXVOd1lIclRCdzVmTk0rNU5BVkNlVVE3cTExcEtYN0RRPT0K",
-      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1021/lobster-bots_26.12.1021_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMHRzWElvbW1ZK3o5dElFT0xnemJmd1B3K0tXUFh1cVNnZDZNdDJxWVVUcGlBaU80TUJpUndNT0tLTEpuR3BLVVdmUk1ZYkRwV1hXcU90SGF5ZGZNb3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUxNTUxCWZpbGU6TG9ic3RlciBCb3RzXzI2LjEyLjExMDFfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoyNi4xMi4xMTAxCk5Ic0lUcnJOaWRmRzY3V28yc2JWM2JCdW1PMFo2WThTUDB5Z0U1SGtpUTkvTFk1N3ErUUhmbDN5VXVkWnhlZ21WTDBDV05tNnFZVEV4cUk0RC84NURBPT0K",
+      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1101/lobster-bots_26.12.1101_amd64.AppImage"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMHZMSWVYSjc5dDN1MVZuQWMzYWRQUUFBTW94Z3U2dk9SVHlyS1BDSjNnOExqM2JLWjhVTmpNdE5EU1owMUFRZFNOQ0pUWFludW5JUkdXQk9JL2RVeVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2NjcxCWZpbGU6TG9ic3RlciBCb3RzXzI2LjEyLjEwMjFfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoyNi4xMi4xMDIxCmREamdMSlZFRFhCTGxtWDZCYUhqREt3RVQwSFZqYUFvbFdDWHE3T2Z1NXZQTHlCaUlWL3IvbXVOd1lIclRCdzVmTk0rNU5BVkNlVVE3cTExcEtYN0RRPT0K",
-      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1021/lobster-bots_26.12.1021_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMHRzWElvbW1ZK3o5dElFT0xnemJmd1B3K0tXUFh1cVNnZDZNdDJxWVVUcGlBaU80TUJpUndNT0tLTEpuR3BLVVdmUk1ZYkRwV1hXcU90SGF5ZGZNb3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUxNTUxCWZpbGU6TG9ic3RlciBCb3RzXzI2LjEyLjExMDFfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoyNi4xMi4xMTAxCk5Ic0lUcnJOaWRmRzY3V28yc2JWM2JCdW1PMFo2WThTUDB5Z0U1SGtpUTkvTFk1N3ErUUhmbDN5VXVkWnhlZ21WTDBDV05tNnFZVEV4cUk0RC84NURBPT0K",
+      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1101/lobster-bots_26.12.1101_amd64.AppImage"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMGtxMEJEb0RRQnVkSVdGa3dUblREWExBSFM0bjdaczhLdmFjemUvQ05TV0tSOEFLZ1JBMnZKbWhERzA3WGJXR0I4RlZTSDJIaERkdEFEeU9SWlhVSGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2NzE1CWZpbGU6TG9ic3RlciBCb3RzXzI2LjEyLjEwMjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjI2LjEyLjEwMjEKd3pQK2RCall5MDh0cXRMcW5qanZxQ3d1cW9aYWR4alprUHY1T3E1azFKMXV2UVJ1K0lkcG9vNGVFLzNZWkN4MFZBT21SQmFybUNWcXlsQXljOWJVRGc9PQo=",
-      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1021/lobster-bots_26.12.1021_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMHFla2dhbXl2N1BiMmR4Y0NackJFQTJwZVRsTWc1U0c3RkkvS0J6SHVIeDd2UHBSNkRCWE1FUDUxQ0R2dVBmdW9EQ25yb2RpV3hkNkRIcFY5U3Y0U0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUxNjU5CWZpbGU6TG9ic3RlciBCb3RzXzI2LjEyLjExMDFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjI2LjEyLjExMDEKK1VLM01KNzFVR3JnM1NLS0ZtclpQMVBqcHRXYzkyVEJwUXNEVVkxY21aM2Noc2U1ZGkyZDBxRk1IQit4cEV2bkdCYUNDeERXZ29ua2JSaVA2QUluQ3c9PQo=",
+      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1101/lobster-bots_26.12.1101_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMGtxMEJEb0RRQnVkSVdGa3dUblREWExBSFM0bjdaczhLdmFjemUvQ05TV0tSOEFLZ1JBMnZKbWhERzA3WGJXR0I4RlZTSDJIaERkdEFEeU9SWlhVSGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2NzE1CWZpbGU6TG9ic3RlciBCb3RzXzI2LjEyLjEwMjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjI2LjEyLjEwMjEKd3pQK2RCall5MDh0cXRMcW5qanZxQ3d1cW9aYWR4alprUHY1T3E1azFKMXV2UVJ1K0lkcG9vNGVFLzNZWkN4MFZBT21SQmFybUNWcXlsQXljOWJVRGc9PQo=",
-      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1021/lobster-bots_26.12.1021_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMHFla2dhbXl2N1BiMmR4Y0NackJFQTJwZVRsTWc1U0c3RkkvS0J6SHVIeDd2UHBSNkRCWE1FUDUxQ0R2dVBmdW9EQ25yb2RpV3hkNkRIcFY5U3Y0U0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUxNjU5CWZpbGU6TG9ic3RlciBCb3RzXzI2LjEyLjExMDFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjI2LjEyLjExMDEKK1VLM01KNzFVR3JnM1NLS0ZtclpQMVBqcHRXYzkyVEJwUXNEVVkxY21aM2Noc2U1ZGkyZDBxRk1IQit4cEV2bkdCYUNDeERXZ29ua2JSaVA2QUluQ3c9PQo=",
+      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1101/lobster-bots_26.12.1101_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMGpHYkJWc3JUeVRxNmRrRTB2eXBNNFpNSjFYRXJacWZndy9yMUpXd3I0SC9TUW5ZemRDS0FCYkk3dFNRUThyRWlNSHRjZ3FLellvWjVUblJIcXpoNXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2NzE1CWZpbGU6TG9ic3RlciBCb3RzXzI2LjEyLjEwMjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjI2LjEyLjEwMjEKdjNwOCtPTkQyQjVJRm9YYUZjNnVONERoNkhWQ1poTkVkMWpFaDB1cW9kWW5lOCs3cUJLdVVTME9pQzkwY1cwOUlFczUvOS9aSnZYN1lHeDk1cUMwQXc9PQo=",
-      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1021/lobster-bots_26.12.1021_x64.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMGp4aXFIalZUMTRpSkhCNVJaa3cweStkTW52eUlnaGJuU1lOKzE5ZitDMzlNYTNPM20vTzVkdE5obHR6cTErNGhtdVNCYkN5OWJhZ1NGV2FnclFOOGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUxNjU5CWZpbGU6TG9ic3RlciBCb3RzXzI2LjEyLjExMDFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjI2LjEyLjExMDEKMFdoZ2hCb2xRSEVtOVhDbUMzaE9lSlBLcVFMeG02V21PMnl3d2t5NFMwdi9HSHpPbHAvYU80ODI4eHhoYjdmRTlnN1BZbVJOS2hFK1pqV0VQaUlEQXc9PQo=",
+      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1101/lobster-bots_26.12.1101_x64.msi"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMG1raE9xbFhkVjhTaWsydFc2UzRPNWVzWVVZODNNUk9GZXRMbTJDZVRyVGljK21TUU9DdG9KVDZ6WnR0cXZmeUgwUjNOTDJLdWhYMDFZK0RWK2d0a0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2NDY5CWZpbGU6TG9ic3RlciBCb3RzLmFwcC50YXIuZ3oJdmVyc2lvbjoyNi4xMi4xMDIxCnNWNWd3UEFJOVduTGFBQWlhamJlMENIb05sVXVSbzY3NXhycllubjlwbWM1ZGxKWjJTYlpZdjYzempuOXdjS2NNSjZ3TVIwa0hwUXBHaVNJSXdIWENnPT0K",
-      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1021/lobster-bots_26.12.1021_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMGpjcERrTFUrdVprNFc3NU5pdCtYNXljU3FVdTV2bnhQY2ZuUU1SNTlCNHNDSUJwZkVZWU9JZ1NTNGUyL2RCemtMMWp2U09heGllRFZXb2VhTEpIQkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUxMzg2CWZpbGU6TG9ic3RlciBCb3RzLmFwcC50YXIuZ3oJdmVyc2lvbjoyNi4xMi4xMTAxCnJZVVlkLzJpM25XckdoZXU0c3dScWtaSk56ck4wcWlFSEhCVGpkdmNjamRGTllaRjE0ZDg1RXM2VW5tTTJlYUlHYzNGcG9UM25CT3Bmd0VQaStoWUR3PT0K",
+      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1101/lobster-bots_26.12.1101_universal.app.tar.gz"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMG1raE9xbFhkVjhTaWsydFc2UzRPNWVzWVVZODNNUk9GZXRMbTJDZVRyVGljK21TUU9DdG9KVDZ6WnR0cXZmeUgwUjNOTDJLdWhYMDFZK0RWK2d0a0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2NDY5CWZpbGU6TG9ic3RlciBCb3RzLmFwcC50YXIuZ3oJdmVyc2lvbjoyNi4xMi4xMDIxCnNWNWd3UEFJOVduTGFBQWlhamJlMENIb05sVXVSbzY3NXhycllubjlwbWM1ZGxKWjJTYlpZdjYzempuOXdjS2NNSjZ3TVIwa0hwUXBHaVNJSXdIWENnPT0K",
-      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1021/lobster-bots_26.12.1021_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMGpjcERrTFUrdVprNFc3NU5pdCtYNXljU3FVdTV2bnhQY2ZuUU1SNTlCNHNDSUJwZkVZWU9JZ1NTNGUyL2RCemtMMWp2U09heGllRFZXb2VhTEpIQkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUxMzg2CWZpbGU6TG9ic3RlciBCb3RzLmFwcC50YXIuZ3oJdmVyc2lvbjoyNi4xMi4xMTAxCnJZVVlkLzJpM25XckdoZXU0c3dScWtaSk56ck4wcWlFSEhCVGpkdmNjamRGTllaRjE0ZDg1RXM2VW5tTTJlYUlHYzNGcG9UM25CT3Bmd0VQaStoWUR3PT0K",
+      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1101/lobster-bots_26.12.1101_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMG1raE9xbFhkVjhTaWsydFc2UzRPNWVzWVVZODNNUk9GZXRMbTJDZVRyVGljK21TUU9DdG9KVDZ6WnR0cXZmeUgwUjNOTDJLdWhYMDFZK0RWK2d0a0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2NDY5CWZpbGU6TG9ic3RlciBCb3RzLmFwcC50YXIuZ3oJdmVyc2lvbjoyNi4xMi4xMDIxCnNWNWd3UEFJOVduTGFBQWlhamJlMENIb05sVXVSbzY3NXhycllubjlwbWM1ZGxKWjJTYlpZdjYzempuOXdjS2NNSjZ3TVIwa0hwUXBHaVNJSXdIWENnPT0K",
-      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1021/lobster-bots_26.12.1021_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMGpjcERrTFUrdVprNFc3NU5pdCtYNXljU3FVdTV2bnhQY2ZuUU1SNTlCNHNDSUJwZkVZWU9JZ1NTNGUyL2RCemtMMWp2U09heGllRFZXb2VhTEpIQkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUxMzg2CWZpbGU6TG9ic3RlciBCb3RzLmFwcC50YXIuZ3oJdmVyc2lvbjoyNi4xMi4xMTAxCnJZVVlkLzJpM25XckdoZXU0c3dScWtaSk56ck4wcWlFSEhCVGpkdmNjamRGTllaRjE0ZDg1RXM2VW5tTTJlYUlHYzNGcG9UM25CT3Bmd0VQaStoWUR3PT0K",
+      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1101/lobster-bots_26.12.1101_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMG1raE9xbFhkVjhTaWsydFc2UzRPNWVzWVVZODNNUk9GZXRMbTJDZVRyVGljK21TUU9DdG9KVDZ6WnR0cXZmeUgwUjNOTDJLdWhYMDFZK0RWK2d0a0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2NDY5CWZpbGU6TG9ic3RlciBCb3RzLmFwcC50YXIuZ3oJdmVyc2lvbjoyNi4xMi4xMDIxCnNWNWd3UEFJOVduTGFBQWlhamJlMENIb05sVXVSbzY3NXhycllubjlwbWM1ZGxKWjJTYlpZdjYzempuOXdjS2NNSjZ3TVIwa0hwUXBHaVNJSXdIWENnPT0K",
-      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1021/lobster-bots_26.12.1021_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUTVWSXdUdjZHMGpjcERrTFUrdVprNFc3NU5pdCtYNXljU3FVdTV2bnhQY2ZuUU1SNTlCNHNDSUJwZkVZWU9JZ1NTNGUyL2RCemtMMWp2U09heGllRFZXb2VhTEpIQkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUxMzg2CWZpbGU6TG9ic3RlciBCb3RzLmFwcC50YXIuZ3oJdmVyc2lvbjoyNi4xMi4xMTAxCnJZVVlkLzJpM25XckdoZXU0c3dScWtaSk56ck4wcWlFSEhCVGpkdmNjamRGTllaRjE0ZDg1RXM2VW5tTTJlYUlHYzNGcG9UM25CT3Bmd0VQaStoWUR3PT0K",
+      "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1101/lobster-bots_26.12.1101_universal.app.tar.gz"
     }
   },
   "android": {
-    "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1021/lobster-bots_26.12.1021_android.apk"
+    "url": "https://github.com/bongkow/lobster-bots-releases/releases/download/v26.12.1101/lobster-bots_26.12.1101_android.apk"
   }
 }
